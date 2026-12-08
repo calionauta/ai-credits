@@ -14,3 +14,6 @@ coverage.out
 stelow.json
 state.md
 skills/
+!.engram/
+.engram/*
+!.engram/config.json
